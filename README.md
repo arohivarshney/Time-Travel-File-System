@@ -153,6 +153,9 @@ This is a basic heuristic for demonstrating suspicious activity detection. It is
 - Improved backup security and recovery mechanisms.
 - Support for nested file restoration.
 
-## Author
 
-Developed as a C++ project exploring file systems, file versioning, monitoring, database integration, and basic security mechanisms.
+## Architecture Diagram
+
+The following diagram shows how the Time-Travel File System works.
+
+![Architecture Diagram](docs/image.png)
