@@ -158,4 +158,5 @@ This is a basic heuristic for demonstrating suspicious activity detection. It is
 
 The following diagram shows how the Time-Travel File System works.
 
-![Architecture Diagram](docs/image.png)
+![Architecture Diagram](image.png)
+
